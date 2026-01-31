@@ -1,0 +1,8 @@
+
+{
+  "name": "Jhon Angelo Ticuña - Wedding Filmmaker",
+  "description": "Una landing page premium para el filmmaker de bodas Jhon Angelo Ticuña, con copy persuasivo y una herramienta interactiva de edición de estilo visual para novios.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
